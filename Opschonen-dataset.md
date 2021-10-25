@@ -1,6 +1,3 @@
-# Opschonen dataset
-
-### Stap 1: 
 _Ik haal alle rijen uit de dataset en bekijk wat er allemaal aangepast zou moeten worden per rij._
 
 **Rij A Wat is je fav huisdier?** <br>
