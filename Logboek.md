@@ -1,0 +1,12 @@
+Dag 1: Maandag 25/10/2021
+Vandaag de eerste les van het vak gehad. We hebben een formulier ingevuld en op basis van dit formulier zijn we in groepjes opgedeeld. Verder kregen we ook een aantal vragen in dat formulier waarvan uiteindelijk onze eerste dataset is gemaakt. Nu gaat het onze taak zijn om hiervoor een programmaatje te maken om datasets op te schonen. Eerst begon ik met het omzetten van deze dataset naar excel zodat ik kon zien welke soort opschoning ik wil gaan maken door middel van Javascript. Deze bevindingen per vraag had ik genoteerd in mijn Wiki onder het kopje Opschonen dataset. 
+
+Check-out: Iedereen zit nog even te zoeken wat ze willen gaan doen. Een paar weten wel al een beetje de richting maar moeten toch nog eventjes kijken. Het gaat wel lekker tot nu toe en het groepje wil elkaar graag helpen.
+
+Dag 2: Dinsdag 26/10/2021
+Vandaag ben ik in de ochtend naar school geweest om de presentatie te bekijken. Dit was even een korte samenvatting van vorig blok maar ik heb toch wel wat handige dingen kunnen noteren. (ZET HIER DE HANDIGE DINGEN) Helaas voelde ik me niet lekker en ben ik na de les naar huis gegaan en ben ik daar gaan uitrusten/slapen.
+
+Check-out: Deze checkout heb ik helaas gemist vandaag ivm ziekte.
+
+Dag 3: Woensdag 27/10/2021
+Ik ben vandaag niet naar de les geweest omdat ik mij nogsteeds niet goed voelde. Ik ga wel verder met mijn opdracht.
