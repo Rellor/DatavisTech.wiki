@@ -15,3 +15,5 @@ Dag 4: Donderdag 28/10/2021
 Vandaag ben ik meteen begonnen met het zien/filteren van de data. Om dit te kunnen doen heb ik een main function aangemaakt waarin ik de vraag heb staan die ik wil filteren. Verder heb ik een kort stukje code gemaakt om de vraag uit de dataset te filteren en die data om te zetten naar kleine letters. Wat nu nog het probleem is is dat alles zonder enter staat op de uitkomst.
 
 Ik ben opnieuw begonnen met mijn functies omdat de code niet binnen functioneel programmeren viel. Nu ben ik met de hulp van Robert een stuk verder en heb ik mijn JSON in kunnen laden. Ik liep steeds vast omdat ik mijn bestand wou fetchen terwijl dit helemaal niet hoeft. Nu heb ik mijn bestand geimport en heb ik door middel van het code voorbeeld en mijn eigen toevoegingen een overzicht gekregen van alle data. Ook zijn de legen vakken gefilterd. Nu wil ik alleen een specifiek antwoord zien.
+
+Checkout: Vandaag was niet echt een spannende dag. Het team heeft wel een hoop kunnen doen en ik heb hulp gekregen van Davey.
