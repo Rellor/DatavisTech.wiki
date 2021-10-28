@@ -9,4 +9,7 @@ Vandaag ben ik in de ochtend naar school geweest om de presentatie te bekijken. 
 Check-out: Deze checkout heb ik helaas gemist vandaag ivm ziekte.
 
 Dag 3: Woensdag 27/10/2021
-Ik ben vandaag niet naar de les geweest omdat ik mij nogsteeds niet goed voelde. Ik ga wel verder met mijn opdracht.
+Ik ben vandaag niet naar de les geweest omdat ik mij nogsteeds niet goed voelde. Ik ga wel verder met mijn opdracht. Ik heb mijn Node opgezet met EJS. Verder heb ik het voor elkaar gekregen om een JSON file te zetten in mijn website door middel van een require. Het probleem waar ik nu tegenaan loop is dat ik alleen maar [object Object] krijg te staan op de plekken waar de data zou moeten staan. Hier ga ik morgen naar kijken.
+
+Dag 4: Donderdag 28/10/2021
+Vandaag ben ik meteen begonnen met het zien/filteren van de data. Om dit te kunnen doen heb ik een main funcion aangemaakt waarin ik de vraag heb staan die ik wil filteren. Verder heb ik een kort stukje code gemaakt om de vraag uit de dataset te filteren en die data om te zetten naar kleine letters. Wat nu nog het probleem is is dat alles zonder enter staat op de uitkomst.
