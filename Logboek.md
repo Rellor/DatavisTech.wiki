@@ -20,8 +20,11 @@ Ik ben opnieuw begonnen met mijn functies omdat de code niet binnen functioneel 
 
 Checkout: Vandaag was niet echt een spannende dag. Het team heeft wel een hoop kunnen doen en ik heb hulp gekregen van Davey. De checkout heb ik gedaan met Davey en Randy.
 
-Dag 5 Vrijdag 29/10/2021
+Dag 5: Vrijdag 29/10/2021
 
 Stand-up: Vandaag is er rond de tijd dat we de stand-up doen niemand van mijn originele groepje aanwezig. Met het groepje waar ik nu mee zit (en gisteren ook de checkout mee deed) hebben we besloten in de ochtend een stand-up te doen ipv een checkout. Randy was gisteren bezig geweest met fetch. Ook heeft hij zijn code gerefactored. Vandaag gaat Randy aan de documentatie zitten (README en WIKI). Davey is bezig geweest met het verwerken van een promise. Ook heeft hij een aantal functies toegevoegd en heeft hij de WIKI geupdate. Hij wil proberen een bar chart te implementeren. Jelle heeft zijn functies dynamisch gemaakt en gaat vandaag een filter functie maken.
 
 Vandaag ga ik proberen om een functie te maken waarmee ik naar lege plekken kijk in de data en deze vul met een bepaalde tekst. Ik weet niet zo goed waar ik moet beginnen dus ik ga eerst nog wat onderzoek doen naar hoe ik dat kan gaan doen. Na wat onderzoek naar console.log voor debugging (LINK NAAR ONDERZOEK) ben ik gaan werken aan de functie. Dit is nu ook gelukt. Waar ik nu alleen tegenaan loop is dat beide filters niet in een keer aangezet kunnen worden. Wanneer dat gebeurt staat het eerste deel goed en werkt het filter ook. Maar bij het 2e deel staat er undefined. Ik denk dat als ik beide filters in een rij kan zetten dat ik dat voorkom. Wat dus nu de volgende stap is het combineren van beide filters in een rij uitkomsten.
+
+Dag 6: Maandag 01/11/2021
+met 8 man standup
