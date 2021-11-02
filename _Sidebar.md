@@ -9,5 +9,7 @@
 
 # Research
 **[Funcional programming](https://github.com/Rellor/DatavisTech/wiki/Functional-programming)**
+console.log
+API's
 
 # Notities
