@@ -1,11 +1,3 @@
-Dag 1: 25/10/2021
-
-Vandaag ga ik onderzoek doen naar verschillende manieren om datasets op te schonen met javascript.
-
-Ik ga eerst beginnen met het krijgen van de dataset in javascript.
-
-Dag 3: 27/10/2021
-
 Ik ben een video gaan kijken over het gebruiken van functional programming. Deze video is: [Learning Functional Programming with Javascript by Anjana Vakil (JSUnconf)](https://www.youtube.com/watch?v=e-5obm1G_FY&t=8s&ab_channel=JSConf) op YouTube.
 
 functional programming is wat minder strikt. andere vormen kunnen zijn van: eerst dit, daarna dit en daarna dit. maar functional programming werkt niet zo.
