@@ -8,8 +8,8 @@
 **[Data cleaning](https://github.com/Rellor/DatavisTech/wiki/Opschonen-dataset)**
 
 # Research
-**[Funcional programming](https://github.com/Rellor/DatavisTech/wiki/Functional-programming)**
-console.log
-API's
+**[Funcional programming](https://github.com/Rellor/DatavisTech/wiki/Functional-programming)**<br>
+**console.log**<br>
+**API's**
 
 # Notities
