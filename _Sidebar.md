@@ -1,7 +1,8 @@
 # Project
-Opdracht
-**[Home](https://github.com/Rellor/DatavisTech/wiki)**
-Peer review
+Opdracht<br>
+**[Home](https://github.com/Rellor/DatavisTech/wiki)**<br>
+Peer review<br>
+Rubric
 
 # Logboek
 **[Logboek](https://github.com/Rellor/DatavisTech/wiki/Logboek)**
