@@ -1,3 +1,5 @@
+Deze week hebben we een dataset die we zelf hebben gemaakt als klas. Deze dataset is nog niet schoon en het is dus onze taak om functies te maken zodat het opschonen een stuk makkelijker gaat bij andere datasets. In het bestand hieronder staan mijn notities per dataset vraag over wat er gedaan zou kunnen worden kwa schoonmaken. Dit maakt het makkelijker voor mij om te kiezen welke functie(s) ik wil gaan maken.
+
 _Ik haal alle rijen uit de dataset en bekijk wat er allemaal aangepast zou moeten worden per rij._
 
 **Rij A Wat is je fav huisdier?** <br>
