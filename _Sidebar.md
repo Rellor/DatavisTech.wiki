@@ -1,5 +1,4 @@
 # Project
-Opdracht<br>
 **[Home](https://github.com/Rellor/DatavisTech/wiki)**<br>
 [Peer review](https://github.com/Rellor/DatavisTech/wiki/Peer-review)<br>
 Rubric
