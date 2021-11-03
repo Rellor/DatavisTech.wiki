@@ -1,7 +1,7 @@
 # Project
 **[Home](https://github.com/Rellor/DatavisTech/wiki)**<br>
 [Peer review](https://github.com/Rellor/DatavisTech/wiki/Peer-review)<br>
-Rubric
+[Rubric](https://github.com/Rellor/DatavisTech/wiki/Rubric)
 
 # Logboek
 **[Logboek](https://github.com/Rellor/DatavisTech/wiki/Logboek)**
