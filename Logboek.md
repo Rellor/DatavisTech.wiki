@@ -30,4 +30,8 @@ Dag 6: Maandag 01/11/2021
 met 8 man standup gedaan. Iedereen was goed opweg. We hebben allemaal een API uitgekozen en gaan daar morgen weer mee verder. Ik ben vandaag ook gaan kijken naar API's. Na twijfelen tussen muziek API's en een API voor IMDB had ik toch gekozen voor de meest logische. De Kanye.rest api. Vervolgens heb ik een nieuwe file aangemaakt om de API te testen en te laten zien en op te schonen in mijn console.
 
 Dag 7: Dinsdag 02/11/2021
-Standup: 
+Output van clean data omgezet naar html. Onderzoek Console.log()
+
+Dag 8: Woensdag 03/11/2021
+
+Standup: Iedereen heeft elkaar een review gegeven. Verder gaat het over het algemeen goed en lopen we niet ergens tegenaan.
