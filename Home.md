@@ -1,1 +1,1 @@
-HOME
+In deze wiki is alles te vinden over mijn leerproces van de laatste 2 weken!
