@@ -83,6 +83,10 @@ Verder ziet de nieuwe code op basis van de modules er zo uit:
 .then(res => { outcome1 = removeQuestionMarksModule(res); return outcome1 }) //eerste output pakt de res op, gooit de function eroverheen en gooit outcome1 eruit
 .then(res => { outcome2 = removeCapitalsModule(outcome1); return outcome2 }) //tweede output pakt de uitkomst op van de eerste then, gooit de functie eroverheen en gooit outcome2 eruit
 //zo gaat het vervolgens door tot outcome 4 waar alle functies in een zitten
+
+//module file
+export const removeQuestionMarksModule = obj => obj.map(item => item.replaceAll("?", "")) // ik maak een export aan die removeQuestionMarksModule heet. vervolgens voer ik de oude code uit maar nu zit het allemaal in een regel!
 ```
+Na het maken van deze modules ben ik verder gegaan aan de README en de peer feedback punten.
 
 DEADLINE: 17:00
