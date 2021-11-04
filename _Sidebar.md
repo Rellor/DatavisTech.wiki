@@ -14,5 +14,4 @@
 **[Console.log](https://github.com/Rellor/DatavisTech/wiki/console.log)**<br>
 
 # ✒️ Notities
-**[Deanna Bosschert](https://github.com/Rellor/DatavisTech/wiki/College-Deanna-Bosschert)**<br>
 **[Joost Faber](https://github.com/Rellor/DatavisTech/wiki/College-Joost-Faber)**
