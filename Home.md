@@ -1,4 +1,6 @@
-In deze wiki is alles te vinden over mijn leerproces van de laatste 2 weken!
+Welkom! In deze wiki is alles te vinden over mijn leerproces van de laatste 2 weken!
+
+![PRAISE THE SUN](https://media4.giphy.com/media/AQRapWCgC7dThyVEYb/200.gif)
 
 # Project
 **[Home](https://github.com/Rellor/DatavisTech/wiki)**<br>
