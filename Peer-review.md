@@ -10,3 +10,11 @@ Punten die ik heb gevonden:
 - Comments in de code zetten over hoe alles werkt
 
 Feedback Randy:
+
+- Logboek headers duidelijk aangeven
+- Code stukken in de WIKI in een code blok zetten
+- Niet de README vergeten
+- Proberen meer comments in de code te zetten
+- console.log() verwijderen voor de oplevering
+
+Ik ben erg dankbaar voor deze feedback en ik ga ze allemaal een voor een verwerken in mijn project!
