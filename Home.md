@@ -47,5 +47,5 @@ Leerlingen:<br>
 [Jelle Kitzen](https://github.com/jellekitz)<br>
 [Ravi Stil](https://github.com/stilravi?tab=repositories)
 
-## Licence\
+## Licence
 MIT license
