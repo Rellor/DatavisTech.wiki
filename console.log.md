@@ -12,6 +12,9 @@ Per log heb je een verschillende soort stijl. Die stijlen zijn hier te zien:
 
 ![log style](https://coderwall-assets-0.s3.amazonaws.com/uploads/picture/file/2099/chrome.jpg)
 
-Ook is het mogelijk om de console log te stijlen via %c
+Ook is het mogelijk om de console log te stijlen via `%c`. Hier is een voorbeeld:
+```javascript
+console.log('%cThis text will now be blue and large', 'color: blue; font-size: x-large');
+```
 
 [Goudoulakis, S. (2020, 7 oktober). Enhance your JS console logging messages (Example). Coderwall. Geraadpleegd op 2 november 2021, van https://coderwall.com/p/m2trga/enhance-your-js-console-logging-messages](https://coderwall.com/p/m2trga/enhance-your-js-console-logging-messages)
